@@ -1,4 +1,4 @@
-<a href="https://fazleyrabbi.dev"><img src="assets/banner.jpg" width="100%" alt="I build, fix and scale the software and AI systems your business runs on. fazleyrabbi.dev"></a>
+<a href="https://fazleyrabbi.dev"><img src="assets/banner-setup.jpg" width="100%" alt="I build, fix and scale the software and AI systems your business runs on. fazleyrabbi.dev"></a>
 
 # Fazley Rabbi
 
