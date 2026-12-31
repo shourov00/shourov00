@@ -2,9 +2,9 @@
 
 # Fazley Rabbi
 
-**Senior Software & AI Engineer**
+**Founder & CTO @ Kodescape LLC · Senior Software & AI Engineer**
 
-I build AI systems and the full products around them, from the interface to the API, the database and the release. My focus is applied AI. I work as a forward deployed engineer (FDE), close to the people who will use the software. I work remotely with US and international teams.
+I co-founded [Kodescape LLC](https://kodescape.com) and lead its engineering. I build AI systems and the full products around them, from the interface to the API, the database and the release. My focus is applied AI. I work as a forward deployed engineer (FDE), close to the people who will use the software. I work remotely with US and international teams.
 
 [Website](https://fazleyrabbi.dev) · [LinkedIn](https://www.linkedin.com/in/fazley-rabbi-850b53180/) · [X](https://x.com/sFazleyRabbi) · [Book a call](https://fazleyrabbi.dev/book-a-call)
 
